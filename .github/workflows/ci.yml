@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_HOST_AUTH_METHOD: trust
+          POSTGRES_DB: hospedaje_pirque
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgres://postgres@localhost:5432/hospedaje_pirque
+      ADMIN_USER: ci
+      PORT: 3000
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Revisar sintaxis
+        run: for f in server.js correo.js db/*.js public/js/*.js; do node --check "$f"; done
+      - name: Crear base de datos
+        run: ADMIN_PASSWORD="$(openssl rand -hex 16)" npm run setup
+      - name: Encender el servidor y probar la API
+        run: |
+          npm start &
+          for i in $(seq 1 30); do curl -sf http://localhost:3000/api/config && break; sleep 1; done
+          curl -sf http://localhost:3000/api/config | grep -q whatsapp
+          curl -sf http://localhost:3000/api/gallery > /dev/null
+          curl -sf http://localhost:3000/ | grep -q "<html"
+          echo "✔ Sitio y API respondiendo"
