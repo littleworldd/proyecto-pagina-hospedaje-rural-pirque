@@ -1,3 +1,4 @@
+// © 2026 Juan Pablo Caro. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 /* Tutorial de reserva paso a paso.
    - Primera visita: nube de bienvenida junto a "Reservar".
    - Al presionar "Reservar": guía por cada campo (llegada, salida, personas, comidas, buscar).

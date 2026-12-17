@@ -1,3 +1,4 @@
+// © 2026 Juan Pablo Caro. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 let WHATSAPP = "56932755654";
 const CABINS = [
   {id:"c1", es:"Habitación Suite", en:"Suite Room", pt:"Suíte", icon:"🏡", priv:true,

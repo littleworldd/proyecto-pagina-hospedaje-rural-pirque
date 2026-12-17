@@ -1,3 +1,4 @@
+// © 2026 Juan Pablo Caro. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 // Contenido de la pestaña "Ayuda". Los textos azules (L) llevan directo a esa parte del panel.
 window.AYUDA_FAQ = function (hora) {
   const L = (go, t) => '<a href="#" class="goto" data-go="' + go + '">' + t + '</a>';
