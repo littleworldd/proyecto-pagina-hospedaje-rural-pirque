@@ -163,8 +163,8 @@ El esquema completo está en [`db/schema.sql`](db/schema.sql).
 **Requisitos:** Node.js 18.17 o superior y PostgreSQL.
 
 ```bash
-git clone https://github.com/littleworldd/proyecto-capstone.git
-cd proyecto-capstone
+git clone https://github.com/littleworldd/proyecto-pagina-hospedaje-rural-pirque.git
+cd proyecto-pagina-hospedaje-rural-pirque
 npm install
 cp .env.example .env      # completa tus datos de PostgreSQL
 npm run setup             # crea la base de datos y tu usuario administrador
@@ -224,8 +224,6 @@ Paleta: terracota · oliva · mostaza · crema · café.
 Desarrollo e identidad visual (logo)
 
 [![GitHub](https://img.shields.io/badge/GitHub-littleworldd-181717?style=flat-square&logo=github)](https://github.com/littleworldd)
-
-Docente guía: Rodrigo José Álvarez Perelló.
 
 ## Licencia
 
