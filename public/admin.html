@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Administración · Hospedaje Rural Pirque</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/admin.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head>
+<body>
+
+<main id="login" class="login" hidden>
+  <form id="loginForm" class="logincard" autocomplete="on" novalidate>
+    <img src="assets/logo.png" alt="Hospedaje Rural Pirque" width="220">
+    <h1>Administración</h1>
+    <p class="muted">Entra con tu usuario y contraseña para gestionar la página.</p>
+    <label>Usuario<input id="lUser" name="username" autocomplete="username" maxlength="30" required></label>
+    <label>Contraseña<input id="lPass" name="password" type="password" autocomplete="current-password" maxlength="200" required></label>
+    <p class="err" id="lErr" role="alert" hidden></p>
+    <button class="btn primary" id="lBtn" type="submit">Entrar</button>
+  </form>
+</main>
+
+<div id="panel" hidden>
+  <header class="bar">
+    <img src="assets/logo.png" alt="Hospedaje Rural Pirque" width="120">
+    <div class="barmid"><b>Panel de administración</b><div class="barlinks"><a class="btn ghost" href="/" target="_blank" rel="noopener">Ver la página</a><a class="btn primary goto" href="#" data-go="ayu">¿Necesitas ayuda?</a></div></div>
+    <div class="barend"><span class="live" id="live" data-s="ok" role="status" title="La página se actualiza sola, no necesitas recargarla"><i aria-hidden="true"></i><b id="liveT">En vivo</b></span><span id="who" class="muted"></span><button class="btn ghost" id="logout" type="button">Cerrar sesión</button></div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Secciones">
+    <button role="tab" id="t-rsv" data-tab="rsv" aria-controls="tab-rsv" aria-selected="true">Reservas <span class="pill" id="rsvPill" hidden></span></button>
+    <button role="tab" id="t-res" data-tab="res" aria-controls="tab-res" aria-selected="false" tabindex="-1">Reseñas</button>
+    <button role="tab" id="t-cor" data-tab="cor" aria-controls="tab-cor" aria-selected="false" tabindex="-1">Correos</button>
+    <button role="tab" id="t-gal" data-tab="gal" aria-controls="tab-gal" aria-selected="false" tabindex="-1">Fotos</button>
+    <button role="tab" id="t-con" data-tab="con" aria-controls="tab-con" aria-selected="false" tabindex="-1">Contacto</button>
+    <button role="tab" id="t-cta" data-tab="cta" aria-controls="tab-cta" aria-selected="false" tabindex="-1">Mi cuenta</button>
+    <button role="tab" id="t-ayu" data-tab="ayu" aria-controls="tab-ayu" aria-selected="false" tabindex="-1">Ayuda</button>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="tab-rsv" role="tabpanel" aria-labelledby="t-rsv">
+      <h2>Reservas</h2>
+      <p class="lead">Cada vez que alguien pulsa “Reservar por WhatsApp” y deja su correo, la solicitud aparece aquí como <b>pendiente</b>. Cuando confirmes que la reserva es real, pulsa “Confirmar”: desde ese momento ese correo puede dejar reseñas. El día de salida, a las 18:00, recibe un correo recordándole que puede hacerlo (es opcional para él).</p>
+      <div class="mailwarn" id="mailWarn" hidden role="alert"></div>
+      <div class="listhead"><h3 id="lhPend">Pendientes</h3><span class="muted" id="rsvPCount"></span></div>
+      <ul class="rsvlist" id="rsvPend"></ul>
+      <p class="empty" id="rsvPEmpty" hidden>No hay solicitudes pendientes.</p>
+      <div class="listhead"><h3 id="lhConf">Confirmadas</h3><span class="muted" id="rsvCCount"></span></div>
+      <ul class="rsvlist" id="rsvConf"></ul>
+      <p class="empty" id="rsvCEmpty" hidden>Todavía no has confirmado ninguna reserva.</p>
+    </section>
+
+    <section id="tab-cor" role="tabpanel" aria-labelledby="t-cor" hidden>
+      <h2>Correos con acceso a reseñas</h2>
+      <p class="lead">Solo los correos con acceso pueden dejar reseñas (y deben verificar el correo con un código). Aquí llegan todos los que pidieron reservar; puedes dar o quitar el acceso cuando quieras.</p>
+      <form class="card addmail" id="mailForm" novalidate>
+        <label for="mailNew">Agregar un correo a mano (por ejemplo, de alguien que reservó por teléfono)</label>
+        <div class="row"><input id="mailNew" type="email" maxlength="120" placeholder="nombre@correo.com" autocomplete="off"><button class="btn primary" id="mailAdd" type="submit">Agregar y dar acceso</button></div>
+      </form>
+      <div class="listhead"><h3 id="lhCor">Correos registrados</h3><span class="muted" id="cCount"></span></div>
+      <ul class="rsvlist" id="cList"></ul>
+      <p class="empty" id="cEmpty" hidden>Todavía no hay correos registrados.</p>
+    </section>
+
+    <section id="tab-gal" role="tabpanel" aria-labelledby="t-gal" hidden>
+      <h2>Fotos de la página</h2>
+      <p class="lead">Elige qué fotos quieres cambiar tocando uno de los 3 botones grandes.</p>
+      <div class="subnav" role="group" aria-label="Tipo de fotos">
+        <button type="button" class="subbtn" data-sub="gal" aria-pressed="true"><b>Galería</b><span>Las fotos grandes de la página</span></button>
+        <button type="button" class="subbtn" data-sub="tar" aria-pressed="false"><b>Tarjetas</b><span>Alojamientos, experiencias y talleres</span></button>
+        <button type="button" class="subbtn" data-sub="rev" aria-pressed="false"><b>Reseñas</b><span>Fotos que suben los huéspedes</span></button>
+      </div>
+
+      <div id="sub-gal" data-sub-box="gal">
+      <p class="lead">Las 6 primeras fotos son las que se ven en la página principal. Para cambiar una, toca “Cambiar” en esa foto o “Poner en la principal” en cualquier otra y elige el lugar. Las demás aparecen al tocar “Ver todas las fotos”.</p>
+
+      <div class="drop" id="drop">
+        <input id="fileIn" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden>
+        <div>
+          <b>Agregar fotos nuevas</b>
+          <p class="muted">JPG, PNG o WEBP, hasta 15 MB cada una y hasta 12 a la vez. Se agregan al inicio de la galería y puedes moverlas después.</p>
+        </div>
+        <button class="btn ghost" id="pick" type="button">Elegir fotos</button>
+      </div>
+      <div class="queue" id="queue" hidden>
+        <ul id="queueList"></ul>
+        <div class="queuebar">
+          <button class="btn primary" id="upBtn" type="button">Subir fotos</button>
+          <button class="btn ghost" id="upClear" type="button">Quitar todas</button>
+          <span class="muted" id="upMsg" role="status"></span>
+        </div>
+      </div>
+
+      <div class="listhead"><h3 id="lhGal">Fotos en la galería</h3><span class="muted" id="gCount"></span></div>
+      <div class="ggrid" id="gGrid"></div>
+      <p class="empty" id="gEmpty" hidden>La galería está vacía. Agrega tu primera foto con el botón “Elegir fotos”.</p>
+      </div>
+
+      <div id="sub-tar" data-sub-box="tar" hidden>
+        <p class="lead">Cada tarjeta puede tener una o varias fotos. La <b>primera</b> es la portada. Si pones más de una, en la página se pueden pasar con puntos y flechas.</p>
+        <input id="tarIn" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden>
+        <div id="tarList"></div>
+      </div>
+
+      <div id="sub-rev" data-sub-box="rev" hidden>
+        <p class="lead">Estas son las fotos que han subido los huéspedes en sus reseñas. Si alguna no corresponde, toca “Quitar foto”. La reseña se mantiene.</p>
+        <div class="listhead"><h3 id="lhFr">Fotos de reseñas</h3><span class="muted" id="frCount"></span></div>
+        <div class="ggrid" id="frGrid"></div>
+        <p class="empty" id="frEmpty" hidden>Todavía nadie ha subido fotos en una reseña.</p>
+      </div>
+    </section>
+
+    <section id="tab-res" role="tabpanel" aria-labelledby="t-res" hidden>
+      <h2>Reseñas</h2>
+      <p class="lead">Aquí ves lo que escribieron tus huéspedes y con qué correo lo hicieron. Se publican de inmediato. Si eliminas una reseña (o una de sus fotos), deja de verse en la página.</p>
+      <div class="listhead"><h3 id="lhRes">Reseñas publicadas</h3><span class="muted" id="rCount"></span></div>
+      <ul class="rlist" id="rList"></ul>
+      <p class="empty" id="rEmpty" hidden>Todavía no hay reseñas publicadas.</p>
+    </section>
+
+    <section id="tab-con" role="tabpanel" aria-labelledby="t-con" hidden>
+      <h2>Número de contacto</h2>
+      <p class="lead">Este número se usa en toda la página: el botón de WhatsApp, el mini chat, el pie de página y los mensajes de reserva.</p>
+      <form id="waForm" class="card" novalidate>
+        <label for="waNum">Número de WhatsApp</label>
+        <div class="phone"><span aria-hidden="true">+</span><input id="waNum" inputmode="numeric" autocomplete="off" maxlength="20" placeholder="56912345678"></div>
+        <p class="hint">Con código de país y sin espacios ni signos. Para Chile se escribe 56 y luego el número de 9 dígitos, por ejemplo 56912345678.</p>
+        <p class="hint" id="waShow"></p>
+        <div class="row">
+          <button class="btn primary" id="waSave" type="submit">Guardar número</button>
+          <a class="btn ghost" id="waTest" href="#" target="_blank" rel="noopener">Probar en WhatsApp</a>
+        </div>
+      </form>
+    </section>
+
+    <section id="tab-cta" role="tabpanel" aria-labelledby="t-cta" hidden>
+      <h2>Mi cuenta</h2>
+      <p class="lead">Cambia la contraseña con la que entras a este panel.</p>
+      <form id="pwForm" class="card" novalidate>
+        <input type="text" name="username" autocomplete="username" hidden>
+        <label>Contraseña actual<input id="pwCur" type="password" autocomplete="current-password" maxlength="200"></label>
+        <label>Contraseña nueva<input id="pwNew" type="password" autocomplete="new-password" maxlength="72"></label>
+        <label>Repite la contraseña nueva<input id="pwNew2" type="password" autocomplete="new-password" maxlength="72"></label>
+        <p class="hint">Mínimo 8 caracteres. Al cambiarla se cierran las sesiones abiertas en otros dispositivos.</p>
+        <div class="row"><button class="btn primary" id="pwSave" type="submit">Cambiar contraseña</button></div>
+      </form>
+    </section>
+
+      <section id="tab-ayu" role="tabpanel" aria-labelledby="t-ayu" hidden>
+      <h2>Ayuda</h2>
+      <p class="lead">Aquí están las dudas más comunes. Toca una pregunta para ver la respuesta. Los textos <a href="#" class="goto" data-go="ayu">azules</a> son botones: tócalos y te llevo directo a esa parte.</p>
+      <input class="ayuq" id="ayuQ" type="search" placeholder="Escribe una palabra para buscar (ej: correo, foto, contraseña)" aria-label="Buscar en la ayuda" autocomplete="off">
+      <p class="muted" id="ayuEmpty" hidden>No encontré preguntas con esa palabra. Prueba con otra más simple.</p>
+      <div id="ayuList"></div>
+    </section>
+
+  </main>
+</div>
+
+<div class="modal" id="confirm" hidden role="dialog" aria-modal="true" aria-labelledby="cTitle">
+  <div class="mbox">
+    <h3 id="cTitle"></h3>
+    <p id="cText"></p>
+    <div class="row end"><button class="btn ghost" id="cNo" type="button">Cancelar</button><button class="btn danger" id="cOk" type="button"></button></div>
+  </div>
+</div>
+
+<div class="modal" id="swap" hidden role="dialog" aria-modal="true" aria-labelledby="sTitle">
+  <div class="mbox swapbox">
+    <h3 id="sTitle"></h3>
+    <div class="swaprev"><img id="sPrev" alt=""><p id="sText"></p></div>
+    <div class="swapgrid" id="sGrid"></div>
+    <div class="row end"><button class="btn ghost" id="sNo" type="button">Cancelar</button></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<button type="button" class="backhelp" id="backHelp" hidden>← Volver a la Ayuda</button>
+<script src="js/ayuda.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+/* ===== Botón y panel de accesibilidad ===== */
+.a11y-btn{position:fixed;z-index:42;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:0 .8rem;min-width:44px;height:44px;border:0;border-radius:99px;background:var(--olive,#7A7536);color:#fff;font:700 .95rem Nunito,system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 24px -10px rgba(58,46,34,.65);transition:transform .45s cubic-bezier(.34,1.56,.64,1),box-shadow .35s ease,background .2s ease}
+.a11y-btn.moving{transition:transform .45s cubic-bezier(.34,1.56,.64,1),box-shadow .35s ease,background .2s ease}
+.a11y-btn svg{width:26px;height:26px;flex:none}
+.a11y-btn span{display:none}
+.a11y-btn.wide span{display:inline}
+.a11y-btn:hover,.a11y-btn:focus-visible{transform:translateY(-2px);box-shadow:0 8px 18px -8px rgba(122,117,54,.75);background:#6a662c}
+.a11y-btn.float{transform:scale(1.08);box-shadow:0 16px 30px -8px rgba(122,117,54,.7)}
+.a11y-btn.float:hover,.a11y-btn.float:focus-visible{transform:scale(1.14)}
+.a11y-btn[aria-expanded="true"]{background:var(--ink,#3A2E22)}
+.a11y-btn:focus-visible,.a11y-panel button:focus-visible{outline:3px solid #1a5fb4;outline-offset:3px}
+
+.a11y-back{position:fixed;inset:0;z-index:94;background:rgba(40,30,20,.45);opacity:0;transition:opacity .3s ease}
+.a11y-back.on{opacity:1}
+.a11y-panel{position:fixed;z-index:95;width:min(400px,calc(100vw - 24px));max-height:calc(100dvh - 100px);overflow-y:auto;overscroll-behavior:contain;padding:1.1rem 1.1rem 1.2rem;border-radius:22px;background:#fff;color:#3A2E22;box-shadow:0 24px 60px -12px rgba(40,30,20,.55),0 0 0 1px rgba(122,117,54,.25);opacity:0;transform:translateY(-10px) scale(.94);transform-origin:top right;transition:opacity .28s ease,transform .34s cubic-bezier(.34,1.4,.64,1)}
+.a11y-panel.on{opacity:1;transform:none}
+.a11y-head{display:flex;justify-content:space-between;gap:.8rem;align-items:flex-start;margin-bottom:.9rem}
+.a11y-head h2{margin:0;font:800 1.35rem Fraunces,Georgia,serif;color:#A8522A}
+.a11y-head p{margin:.25rem 0 0;font-size:.92rem;line-height:1.35;color:#5b4a3a}
+.a11y-x{flex:none;width:40px;height:40px;border:0;border-radius:50%;background:#F6F1E4;color:#3A2E22;display:grid;place-items:center;cursor:pointer;transition:background .2s,transform .3s cubic-bezier(.34,1.56,.64,1)}
+.a11y-x:hover{background:#ece3cf;transform:rotate(90deg)}
+.a11y-x svg{width:20px;height:20px}
+.a11y-ic{flex:none;width:40px;height:40px;border-radius:12px;background:#F6F1E4;color:#7A7536;display:grid;place-items:center;transition:background .2s,color .2s}
+.a11y-ic svg{width:24px;height:24px}
+.a11y-size{display:flex;align-items:center;gap:.7rem;padding:.7rem;margin-bottom:.7rem;border:1.5px solid #D6D0C8;border-radius:16px}
+.a11y-sl{flex:1;min-width:0;line-height:1.25}
+.a11y-sl b{display:block;font-size:1rem}
+.a11y-sl small{font-size:.85rem;color:#5b4a3a}
+.a11y-step{flex:none;min-width:48px;height:48px;border:0;border-radius:14px;background:#7A7536;color:#fff;font:800 1.05rem Nunito,system-ui,sans-serif;cursor:pointer;transition:transform .25s cubic-bezier(.34,1.56,.64,1),background .2s}
+.a11y-step:hover:not([disabled]){transform:scale(1.07)}
+.a11y-step:active:not([disabled]){transform:scale(.94)}
+.a11y-step[disabled]{background:#cfcab9;color:#6b6350;cursor:not-allowed}
+.a11y-panel,.a11y-panel *{box-sizing:border-box}
+.a11y-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem}
+.a11y-tg{position:relative;display:flex;align-items:center;gap:.75rem;min-height:60px;padding:.55rem .6rem;border:1.5px solid #D6D0C8;border-radius:16px;background:#fff;color:inherit;text-align:left;font:inherit;cursor:pointer;transition:background .25s,border-color .25s,transform .25s cubic-bezier(.34,1.56,.64,1)}
+.a11y-tg.wide{grid-column:1/-1}
+.a11y-tg{min-width:0}
+.a11y-tx{flex:1 1 auto}
+.a11y-tg:hover{transform:translateY(-2px);border-color:#C9A68A}
+.a11y-tg:active{transform:scale(.97)}
+.a11y-tx{display:flex;flex-direction:column;min-width:0;line-height:1.2}
+.a11y-tx b{font-size:.92rem}
+.a11y-tx small{font-size:.8rem;color:#5b4a3a;margin-top:.15rem}
+.a11y-sw{margin-left:auto;flex:none;position:relative;width:38px;height:22px;border-radius:99px;background:#cfcab9;transition:background .25s}
+.a11y-sw::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.35);transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.a11y-tg[aria-pressed="true"]{background:#F3F1DE;border-color:#7A7536}
+.a11y-tg[aria-pressed="true"] .a11y-ic{background:#7A7536;color:#fff}
+.a11y-tg[aria-pressed="true"] .a11y-sw{background:#7A7536}
+.a11y-tg[aria-pressed="true"] .a11y-sw::after{transform:translateX(16px)}
+.a11y-reset{display:flex;align-items:center;justify-content:center;gap:.5rem;width:100%;margin-top:.8rem;padding:.8rem;border:1.5px solid #A8522A;border-radius:99px;background:#fff;color:#A8522A;font:800 .98rem Nunito,system-ui,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.a11y-reset:hover{background:#A8522A;color:#fff}
+.a11y-reset svg{width:20px;height:20px}
+
+/* celular: burbuja abajo a la izquierda y hoja que sube desde abajo */
+@media(max-width:860px){
+  .a11y-btn,.a11y-btn.wide{left:14px!important;top:auto!important;right:auto;bottom:calc(1.2rem + env(safe-area-inset-bottom,0px));width:58px;height:58px;min-width:58px!important;height:58px!important;padding:0;gap:0;animation:a11ypop .6s cubic-bezier(.34,1.56,.64,1) .4s both}
+  .a11y-btn.float{transform:none;box-shadow:0 10px 24px -10px rgba(58,46,34,.65)}
+  .a11y-btn svg{width:32px;height:32px}
+  .a11y-btn span,.a11y-btn.wide span{display:none}
+  .a11y-panel{left:0!important;right:0!important;top:auto!important;bottom:0;width:100%;max-height:84dvh!important;padding-bottom:calc(1.2rem + env(safe-area-inset-bottom,0px));border-radius:24px 24px 0 0;transform:translateY(100%);transform-origin:bottom center;transition:transform .4s cubic-bezier(.22,.9,.3,1),opacity .25s ease;opacity:1}
+  .a11y-panel.on{transform:none}
+}
+@media(max-width:560px){.a11y-tg{min-height:64px}.a11y-tx b{font-size:1rem}}
+@keyframes a11ypop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
+
+/* con el texto agrandado, la barra de arriba (menú, idioma, botones) mantiene su tamaño para no apretarse */
+html.a11y-ts nav a{font-size:calc(.95rem / var(--a11yf));padding:calc(.5rem / var(--a11yf)) calc(1rem / var(--a11yf))}
+html.a11y-ts .top .cta,html.a11y-ts .a11y-btn{font-size:calc(.95rem / var(--a11yf))}
+html.a11y-ts .langbox select,html.a11y-ts .lbtn{font-size:calc(.9rem / var(--a11yf))}
+@media(max-width:860px){html.a11y-ts nav a{padding:calc(.5rem / var(--a11yf)) calc(.55rem / var(--a11yf))}}
+
+/* regla de lectura */
+.a11y-rl{position:fixed;left:0;right:0;z-index:92;background:rgba(0,0,0,.58);pointer-events:none}
+.a11y-rl-t{top:0}
+.a11y-rl-b{bottom:0}
+.a11y-rl[hidden]{display:none}
+
+/* ===== Ajustes de la página ===== */
+html.a11y-contrast{--olive:#3b3a0d;--rust:#7a2300;--ink:#000;--paper:#fff;--tan:#5a3d26;--sand:#444}
+html.a11y-contrast body{background:#fff;color:#000}
+html.a11y-contrast p,html.a11y-contrast li,html.a11y-contrast small,html.a11y-contrast label,html.a11y-contrast figcaption{color:#000}
+html.a11y-contrast *{text-shadow:none!important}
+html.a11y-contrast a{text-decoration:underline}
+html.a11y-contrast .top,html.a11y-contrast nav,html.a11y-contrast .search,html.a11y-contrast .trust,html.a11y-contrast .langbox{background:#fff!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+html.a11y-contrast .search,html.a11y-contrast .trust,html.a11y-contrast .langbox,html.a11y-contrast nav,html.a11y-contrast .card,html.a11y-contrast .feat,html.a11y-contrast .rform{border:2px solid #000!important}
+html.a11y-contrast .hero::before,html.a11y-contrast .hero::after{opacity:.55}
+html.a11y-dark{filter:invert(.92) hue-rotate(180deg)}
+html.a11y-gray{filter:grayscale(1)}
+html.a11y-dark.a11y-gray{filter:invert(.92) hue-rotate(180deg) grayscale(1)}
+html.a11y-dark img,html.a11y-dark video,html.a11y-dark .hero::before,html.a11y-dark .hero::after,html.a11y-dark .deco,html.a11y-dark iframe,html.a11y-dark .igfab,html.a11y-dark .wafab,html.a11y-dark .lflag{filter:invert(1) hue-rotate(180deg)}
+html.a11y-dark .a11y-btn,html.a11y-dark .a11y-panel,html.a11y-dark .a11y-back{filter:none}
+html.a11y-font body,html.a11y-font body *{font-family:Verdana,Tahoma,Arial,sans-serif!important}
+html.a11y-space body,html.a11y-space p,html.a11y-space li,html.a11y-space small,html.a11y-space label,html.a11y-space figcaption,html.a11y-space blockquote,html.a11y-space .lead{line-height:1.9!important;letter-spacing:.04em!important;word-spacing:.14em!important}
+html.a11y-links a,html.a11y-links button:not(.a11y-btn):not(.a11y-tg):not(.a11y-step):not(.a11y-x):not(.a11y-reset){text-decoration:underline!important;outline:3px solid #1a5fb4;outline-offset:2px}
+html.a11y-cursor,html.a11y-cursor *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 24 24'%3E%3Cpath d='M5 2l14 8-6.2 1.8L10 18z' fill='%23000' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") 6 3,auto!important}
+html.a11y-cursor a,html.a11y-cursor a *,html.a11y-cursor button,html.a11y-cursor button *,html.a11y-cursor select,html.a11y-cursor [role="button"]{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='%23ffd23f' fill-opacity='.45' stroke='%23000' stroke-width='1.6'/%3E%3Cpath d='M9 6l8 6-3.4 1-1.8 3.4z' fill='%23000' stroke='%23fff' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E") 22 22,pointer!important}
+
+/* ===== Quitar animaciones =====
+   Copia de todas las reglas "prefers-reduced-motion" de styles.css, activada con el botón del panel,
+   más un freno general para cualquier movimiento que no esté listado. */
+html.no-anim *,html.no-anim *::before,html.no-anim *::after{animation-duration:.001ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+html.no-anim .a11y-btn{animation:none!important}
+html.no-anim{scroll-behavior:auto}
+html.no-anim .reveal{opacity:1;filter:none;transform:none;transition:none}
+html.no-anim .dim,html.no-anim .chat{transition:none}
+html.no-anim .wafab,html.no-anim .wafab svg,html.no-anim .chat,html.no-anim .go,html.no-anim .cx,html.no-anim .csend{transition:none}
+html.no-anim .wafab:hover::before{animation:none}
+html.no-anim .chat .chead,html.no-anim .chat .bub,html.no-anim .chat .cform{opacity:1;transform:none;animation:none!important}
+html.no-anim .fv *,html.no-anim .nc.open .pmap{animation:none!important}
+html.no-anim .lbtn,html.no-anim .lbtn svg,html.no-anim .llist,html.no-anim .llist button,html.no-anim .llist .lck,html.no-anim .feat,html.no-anim #talls .card,html.no-anim #talls .pic,html.no-anim #talls .pic::after,html.no-anim #cabins .card,html.no-anim #cabins .pic,html.no-anim #cabins .pic::after,html.no-anim .chip,html.no-anim .chip svg,html.no-anim .pop,html.no-anim .pop>*,html.no-anim .pl,html.no-anim .ptab{transition:none!important}
+html.no-anim .cal,html.no-anim .ndim{animation:none;transition:none}
+html.no-anim nav{transition:none}
+html.no-anim .langbox,html.no-anim .lbtn,html.no-anim .lbtn *{transition:none!important}
+html.no-anim .sfade{display:none}
+html.no-anim .bdim,html.no-anim .lb,html.no-anim .lbf,html.no-anim .top .cta,html.no-anim .top .cta.moving,html.no-anim .pol button{transition:none}
+html.no-anim .pol.in button,html.no-anim .search.spot{animation:none}
+html.no-anim .sec>*{scale:1;opacity:1;transition:none}
+html.no-anim .igfab,html.no-anim .igfab svg{transition:none}
+html.no-anim .igfab:hover::before{animation:none}
+html.no-anim .ga,html.no-anim .gabd,html.no-anim .cert,html.no-anim .certbox,html.no-anim .trust,html.no-anim .gfan i,html.no-anim .gax,html.no-anim .gi button{transition:none!important}
+html.no-anim .gi.in button,html.no-anim .galmore.in .gfan i,html.no-anim .ga.on .gahead h2,html.no-anim .ga.on .gahead small,html.no-anim .lbf img.swap{animation:none!important}
+html.no-anim .pk-bd,html.no-anim .pk,html.no-anim .pk-box{transition:none}

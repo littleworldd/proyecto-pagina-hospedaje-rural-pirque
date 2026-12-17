@@ -1,0 +1,362 @@
+[
+ {
+  "archivo": "p01.jpg",
+  "miniatura": "t/p01.jpg",
+  "ancho": 640,
+  "alto": 480,
+  "rotacion": -2.5,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 1
+ },
+ {
+  "archivo": "p07.jpg",
+  "miniatura": "t/p07.jpg",
+  "ancho": 640,
+  "alto": 480,
+  "rotacion": 2,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 2
+ },
+ {
+  "archivo": "p03.jpg",
+  "miniatura": "t/p03.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": -1.5,
+  "encuadre": "50% 68%",
+  "titulo_idx": null,
+  "posicion": 3
+ },
+ {
+  "archivo": "p11.jpg",
+  "miniatura": "t/p11.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": 2.8,
+  "encuadre": "50% 27%",
+  "titulo_idx": null,
+  "posicion": 4
+ },
+ {
+  "archivo": "p06.jpg",
+  "miniatura": "t/p06.jpg",
+  "ancho": 640,
+  "alto": 430,
+  "rotacion": -2,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 5
+ },
+ {
+  "archivo": "p02.jpg",
+  "miniatura": "t/p02.jpg",
+  "ancho": 640,
+  "alto": 362,
+  "rotacion": 1.6,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 6
+ },
+ {
+  "archivo": "p05.jpg",
+  "miniatura": "t/p05.jpg",
+  "ancho": 640,
+  "alto": 640,
+  "rotacion": -2.2,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 7
+ },
+ {
+  "archivo": "p04.jpg",
+  "miniatura": "t/p04.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": 1.8,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 8
+ },
+ {
+  "archivo": "p13.jpg",
+  "miniatura": "t/p13.jpg",
+  "ancho": 640,
+  "alto": 640,
+  "rotacion": -1.4,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 9
+ },
+ {
+  "archivo": "p09.jpg",
+  "miniatura": "t/p09.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": 2.4,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 10
+ },
+ {
+  "archivo": "p10.jpg",
+  "miniatura": "t/p10.jpg",
+  "ancho": 640,
+  "alto": 640,
+  "rotacion": -2.6,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 11
+ },
+ {
+  "archivo": "p08.jpg",
+  "miniatura": "t/p08.jpg",
+  "ancho": 640,
+  "alto": 362,
+  "rotacion": 1.2,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 12
+ },
+ {
+  "archivo": "p15.jpg",
+  "miniatura": "t/p15.jpg",
+  "ancho": 640,
+  "alto": 640,
+  "rotacion": -1.8,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 13
+ },
+ {
+  "archivo": "p14.jpg",
+  "miniatura": "t/p14.jpg",
+  "ancho": 640,
+  "alto": 640,
+  "rotacion": 2.2,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 14
+ },
+ {
+  "archivo": "p16.jpg",
+  "miniatura": "t/p16.jpg",
+  "ancho": 640,
+  "alto": 640,
+  "rotacion": -1,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 15
+ },
+ {
+  "archivo": "p17.jpg",
+  "miniatura": "t/p17.jpg",
+  "ancho": 640,
+  "alto": 480,
+  "rotacion": 2.6,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 16
+ },
+ {
+  "archivo": "p12.jpg",
+  "miniatura": "t/p12.jpg",
+  "ancho": 338,
+  "alto": 600,
+  "rotacion": -2.4,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 17
+ },
+ {
+  "archivo": "p18.jpg",
+  "miniatura": "t/p18.jpg",
+  "ancho": 640,
+  "alto": 640,
+  "rotacion": 1.6,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 18
+ },
+ {
+  "archivo": "q01.jpg",
+  "miniatura": "t/q01.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": 1.9,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 19
+ },
+ {
+  "archivo": "q05.jpg",
+  "miniatura": "t/q05.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": -2.3,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 20
+ },
+ {
+  "archivo": "q06.jpg",
+  "miniatura": "t/q06.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": 2.6,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 21
+ },
+ {
+  "archivo": "q07.jpg",
+  "miniatura": "t/q07.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": -1.6,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 22
+ },
+ {
+  "archivo": "q08.jpg",
+  "miniatura": "t/q08.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": 2.1,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 23
+ },
+ {
+  "archivo": "q09.jpg",
+  "miniatura": "t/q09.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": -2.7,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 24
+ },
+ {
+  "archivo": "q10.jpg",
+  "miniatura": "t/q10.jpg",
+  "ancho": 640,
+  "alto": 480,
+  "rotacion": 1.4,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 25
+ },
+ {
+  "archivo": "q11.jpg",
+  "miniatura": "t/q11.jpg",
+  "ancho": 640,
+  "alto": 480,
+  "rotacion": -1.9,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 26
+ },
+ {
+  "archivo": "q12.jpg",
+  "miniatura": "t/q12.jpg",
+  "ancho": 640,
+  "alto": 480,
+  "rotacion": 2.5,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 27
+ },
+ {
+  "archivo": "q13.jpg",
+  "miniatura": "t/q13.jpg",
+  "ancho": 640,
+  "alto": 480,
+  "rotacion": -1.2,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 28
+ },
+ {
+  "archivo": "q14.jpg",
+  "miniatura": "t/q14.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": 1.9,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 29
+ },
+ {
+  "archivo": "q15.jpg",
+  "miniatura": "t/q15.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": -2.3,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 30
+ },
+ {
+  "archivo": "q16.jpg",
+  "miniatura": "t/q16.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": 2.6,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 31
+ },
+ {
+  "archivo": "q17.jpg",
+  "miniatura": "t/q17.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": -1.6,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 32
+ },
+ {
+  "archivo": "q18.jpg",
+  "miniatura": "t/q18.jpg",
+  "ancho": 480,
+  "alto": 640,
+  "rotacion": 2.1,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 33
+ },
+ {
+  "archivo": "q19.jpg",
+  "miniatura": "t/q19.jpg",
+  "ancho": 640,
+  "alto": 480,
+  "rotacion": -2.7,
+  "encuadre": null,
+  "titulo_idx": null,
+  "posicion": 34
+ },
+ {
+  "archivo": "g1.jpg",
+  "miniatura": null,
+  "ancho": 900,
+  "alto": 471,
+  "rotacion": -2.5,
+  "encuadre": null,
+  "titulo_idx": 0,
+  "posicion": 35
+ },
+ {
+  "archivo": "g2.jpg",
+  "miniatura": null,
+  "ancho": 340,
+  "alto": 310,
+  "rotacion": 2,
+  "encuadre": null,
+  "titulo_idx": 1,
+  "posicion": 36
+ }
+]

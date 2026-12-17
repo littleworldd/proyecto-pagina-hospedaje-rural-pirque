@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+
+# Credenciales: NUNCA subir
+.env
+.env.*
+!.env.example
+
+# Archivos generados en ejecución
+papelera/
+public/assets/reviews/
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos comprimidos (evita subir copias del proyecto con .env dentro)
+*.rar
+*.zip
+*.7z

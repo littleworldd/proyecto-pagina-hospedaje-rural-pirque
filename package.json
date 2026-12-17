@@ -1,0 +1,22 @@
+{
+  "name": "hospedaje-rural-pirque",
+  "version": "1.0.0",
+  "description": "Sitio web y panel de administración de Hospedaje Rural Pirque (Node.js + PostgreSQL)",
+  "main": "server.js",
+  "private": true,
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "setup": "node db/setup.js",
+    "admin": "node db/admin.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.0.0",
+    "nodemailer": "^6.9.16",
+    "pg": "^8.13.1",
+    "sharp": "^0.33.5"
+  }
+}
