@@ -1,3 +1,4 @@
+/* © 2026 Juan Pablo Caro. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE. */
 /* ===== Botón y panel de accesibilidad ===== */
 .a11y-btn{position:fixed;z-index:42;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:0 .8rem;min-width:44px;height:44px;border:0;border-radius:99px;background:var(--olive,#7A7536);color:#fff;font:700 .95rem Nunito,system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 24px -10px rgba(58,46,34,.65);transition:transform .45s cubic-bezier(.34,1.56,.64,1),box-shadow .35s ease,background .2s ease}
 .a11y-btn.moving{transition:transform .45s cubic-bezier(.34,1.56,.64,1),box-shadow .35s ease,background .2s ease}

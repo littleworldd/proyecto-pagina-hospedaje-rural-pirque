@@ -1,26 +1,29 @@
-MIT License
+Copyright (c) 2026 Juan Pablo Caro y colaboradores. Todos los derechos reservados.
 
-Copyright (c) 2026 Juan Pablo Caro y colaboradores
+AVISO DE PROPIEDAD — SOFTWARE PROPIETARIO
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Este repositorio se publica únicamente para que pueda ser visto y evaluado
+como portafolio profesional y proyecto de título. Publicarlo en GitHub no
+otorga ninguna licencia de uso.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Sin autorización previa y por escrito del autor, NO está permitido:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+  - copiar, descargar para reutilizar o reproducir el código, total o
+    parcialmente;
+  - modificarlo, adaptarlo o crear obras derivadas a partir de él;
+  - usarlo, instalarlo o desplegarlo con fines comerciales o para terceros;
+  - distribuirlo, publicarlo, sublicenciarlo o venderlo.
 
----
-Las fotografías, el logo y la marca "Hospedaje Rural Pirque" (carpeta
-public/assets y docs/diseno) pertenecen a su dueña y no están cubiertos por
-esta licencia.
+Lo único permitido es ver el código en GitHub y usar las funciones que la
+plataforma GitHub ofrece según sus Términos de Servicio. Ninguna de esas
+funciones da derecho a usar el código fuera de GitHub.
+
+Las fotografías, el logo y la marca "Hospedaje Rural Pirque" (carpetas
+public/assets y docs/diseno) pertenecen a su dueña y tampoco pueden usarse
+sin su autorización.
+
+Para solicitar una licencia o contratar una adaptación de este sistema,
+contacta al autor a través de su perfil de GitHub:
+https://github.com/littleworldd
+
+EL SOFTWARE SE ENTREGA "TAL CUAL", SIN GARANTÍAS DE NINGÚN TIPO.

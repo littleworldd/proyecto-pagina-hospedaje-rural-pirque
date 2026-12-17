@@ -1,3 +1,4 @@
+// © 2026 Juan Pablo Caro. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 // Accesibilidad (parte 2): botón y panel de ajustes. Se carga DESPUÉS de main.js.
 (function(){
   var X = window.A11Y; if(!X) return;

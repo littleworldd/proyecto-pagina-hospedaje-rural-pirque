@@ -1,3 +1,4 @@
+// © 2026 Juan Pablo Caro. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 // Accesibilidad (parte 1): se carga ANTES que main.js.
 // Aplica de inmediato los ajustes guardados (sin parpadeos) y hace que "Quitar animaciones"
 // también sea respetado por el código de la página, como si el aparato pidiera menos movimiento.

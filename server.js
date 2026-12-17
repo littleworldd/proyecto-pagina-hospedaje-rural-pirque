@@ -1,3 +1,4 @@
+// © 2026 Juan Pablo Caro. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 const path = require('path');
 const fs = require('fs');
 const fsp = fs.promises;

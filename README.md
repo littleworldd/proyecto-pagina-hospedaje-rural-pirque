@@ -11,6 +11,7 @@ Reservas conectadas a WhatsApp, reseñas verificadas por correo, panel de admini
 
 [![Sitio en producción](https://img.shields.io/badge/Sitio_en_vivo-hospedajeruralpirque.alwaysdata.net-B5481F?style=for-the-badge)](https://hospedajeruralpirque.alwaysdata.net)
 [![Presentación](https://img.shields.io/badge/Presentación-PDF-6B6B2A?style=for-the-badge)](docs/presentacion/Presentacion-Hospedaje-Rural-Pirque.pdf)
+[![Licencia](https://img.shields.io/badge/Licencia-Todos_los_derechos_reservados-8B1E1E?style=for-the-badge)](LICENSE)
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
@@ -160,6 +161,8 @@ El esquema completo está en [`db/schema.sql`](db/schema.sql).
 
 ## Instalación local
 
+> ⚠️ Estas instrucciones documentan cómo se instala el sistema y son para uso autorizado (la clienta, su soporte técnico o evaluación académica). El código no tiene licencia de uso libre: ver [Licencia](#licencia).
+
 **Requisitos:** Node.js 18.17 o superior y PostgreSQL.
 
 ```bash
@@ -227,4 +230,8 @@ Desarrollo e identidad visual (logo)
 
 ## Licencia
 
-El código se publica bajo licencia [MIT](LICENSE). Las fotografías, el logo y la marca *Hospedaje Rural Pirque* pertenecen a su dueña y no se incluyen en esa licencia.
+**© 2026 Juan Pablo Caro. Todos los derechos reservados.**
+
+Este repositorio es **público solo como portafolio**: puedes ver el código, pero no copiarlo, modificarlo, reutilizarlo ni usarlo comercialmente sin autorización escrita del autor. Las fotografías, el logo y la marca *Hospedaje Rural Pirque* pertenecen a su dueña. Detalles en [`LICENSE`](LICENSE).
+
+¿Te interesa un sistema así para tu hospedaje, cabañas o negocio turístico? Contáctame a través de [mi perfil de GitHub](https://github.com/littleworldd).

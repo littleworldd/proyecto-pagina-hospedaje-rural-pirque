@@ -1,3 +1,4 @@
+// © 2026 Juan Pablo Caro. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 // Envío de correos (códigos de verificación y recordatorio de reseña).
 // Si falta nodemailer o la configuración SMTP, el sitio sigue funcionando: solo no se envían correos.
 let nodemailer = null;
